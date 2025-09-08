@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FAFAFA">
+
+    <!-- Input tanggal -->
+    <EditText
+        android:id="@+id/inputTanggalKeuntungan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="📅 Masukkan tanggal (dd/MM/yyyy)"
+        android:padding="14dp"
+        android:background="@android:drawable/editbox_background_normal"
+        android:textColor="#212121"
+        android:textSize="16sp" />
+
+    <!-- Tombol cari -->
+    <Button
+        android:id="@+id/btnCariKeuntungan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:backgroundTint="#1976D2"
+        android:text="🔍 Cari Keuntungan"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Tabel Laporan -->
+    <TableLayout
+        android:id="@+id/tableKeuntungan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:stretchColumns="1"
+        android:background="#FFFFFF"
+        android:elevation="4dp"
+        android:padding="8dp">
+
+        <!-- Header -->
+        <TableRow
+            android:background="#1976D2"
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tanggal"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Uang Masuk"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Uang Keluar "
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Keuntungan"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp" />
+        </TableRow>
+    </TableLayout>
+
+    <!-- Pesan -->
+    <TextView
+        android:id="@+id/txtHasilKeuntungan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tidak ada keuntungan di tanggal ini."
+        android:textSize="16sp"
+        android:padding="14dp"
+        android:textColor="#D32F2F"
+        android:gravity="center"
+        android:visibility="gone"
+        android:textStyle="bold"/>
+</LinearLayout>

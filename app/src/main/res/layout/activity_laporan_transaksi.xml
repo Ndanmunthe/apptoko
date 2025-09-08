@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    tools:context=".LaporanTransaksiActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Input filter tanggal -->
+        <EditText
+            android:id="@+id/inputTanggalTransaksi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="📅 Cari berdasarkan tanggal (dd/MM/yyyy)"
+            android:padding="14dp"
+            android:background="@android:drawable/editbox_background_normal"
+            android:textColor="#212121"
+            android:textSize="16sp" />
+
+        <!-- Tombol filter -->
+        <Button
+            android:id="@+id/btnCariTransaksi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:backgroundTint="#1976D2"
+            android:text="🔍 Cari Transaksi"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- RecyclerView untuk tabel transaksi -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerTransaksi"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="20dp"
+            android:layout_weight="1"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:padding="8dp"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
